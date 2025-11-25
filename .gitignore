@@ -1,0 +1,21 @@
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Virtual environments
+venv/
+.env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup and temp files
+backup-md/
+TBD-TEMP.txt
+
+# Generated PDFs
+pdf-lessons/
